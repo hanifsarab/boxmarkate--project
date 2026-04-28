@@ -1,0 +1,79 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef7f1;
+
+}
+.container{
+    background:white;
+    padding:30px;
+    margin: 80px auto;
+    border-radius:12px;
+    width:750px;
+    border:1px solid #cde8d6;
+    box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+.logo{
+    width: 40px;
+    height: 40px;
+}
+.boxmark-header h2{
+    color: #2f855a;
+}
+.boxmark-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.container .prodact-form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15PX;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+
+}
+.form-group label{
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #2f855a;
+
+}
+.form-group input, select{
+    padding: 10px;
+    border: 1px solid #a8d5ba ;
+    border-radius: 8px;
+    background-color: #f7fcf9;
+    outline: none;
+    transition: 0.2s;
+
+}
+input:focus, select:focus{
+    border-color:#2f855a;
+    background:white;
+}
+.submit-btn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #38a169;
+    color: white;
+}
+.submit-btn:hover{
+    background-color: #2f855a;
+}
+.full{
+    grid-column: span 2;
+}
+
+

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Markate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <div class="boxmark-header">
+            <img src="image/img-logo.jpeg" alt="" class="logo">
+            <h2>Box Markate</h2>
+        </div>
+
+        <form class="prodact-form">
+            <div class="form-group">
+                <label for="porname"> Prodact name</label>
+                <input type="text" name="porname" id="porname" placeholder="Enter prodact name">
+            </div>
+            <div class="form-group">
+                <label for="picprodact"> Prodact Picture></label>
+                <input type="file" name="picprodact" id="picprodact">
+            </div>
+            <div class="form-group">
+                <label for="orgprice"> Orginal price</label>
+                <input type="number" name="orgprice" id="orgprice" placeholder=" Orginal price">
+            </div>
+            <div class="form-group">
+                <label for="disprice"> discoun price</label>
+                <input type="number" name="disprice" id="disprice">
+            </div>
+            <div class="form-group">
+                <label for="trncost"> Transfer cost</label>
+                <input type="number" name="trncost" id="trncost" placeholder="Transfer cost">
+            </div>
+            <din class="form-group">
+                <label for="size">Size</label>
+                <select name="size" id="size">
+                    <option> Small</option>
+                    <option> Medium</option>
+                    <option >Large</option>
+                </select>
+            </din>
+            <div class="form-group">
+                <label for="color">Prodact colr</label>
+                <input type="text" name="color" inputmode="color" placeholder="choose prodact color">
+            </div>
+            <div class="form-group">
+                <label for="splname">Sapplier name</label>
+                <input type="text" name="splname" id="splname" placeholder="Enter sapplier name">
+            </div>
+            <div class="form-group full">
+                <button class="submit-btn" type="submit">Add Prodact</button>
+            </div>
+        </form>
+    </section>
+    
+</body>
+</html>
